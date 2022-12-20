@@ -1,15 +1,15 @@
-import { Entity, Fields } from "remult";
+import { Entity, Fields } from 'remult';
 
-@Entity("tests", {
-	allowApiCrud: true,
+@Entity('tests', {
+  allowApiCrud: true,
 })
 export class Test {
-	@Fields.uuid()
-	id!: string;
+  @Fields.uuid()
+  id!: string;
 
-	@Fields.string()
-	name = "";
+  @Fields.string()
+  name = '';
 
-	@Fields.number()
-	unitPrice = 0;
+  @Fields.number()
+  unitPrice = 0;
 }
