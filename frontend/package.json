@@ -6,9 +6,9 @@
   "license": "MIT",
   "repository": "https://github.com/TranSonGithub/remult-app.git",
   "scripts": {
-    "dev": "concurrently -k -n \"API,WEB\" -c \"bgBlue.bold,bgGreen.bold\" \"ts-node -P tsconfig.node.json server/\" \"vite\"",
-    "start": "vite",
-    "build": "tsc && vite build",
+    "dev": "node init && concurrently -k -n \"API,WEB\" -c \"bgBlue.bold,bgGreen.bold\" \"ts-node -P tsconfig.node.json server/\" \"vite\"",
+    "start": "node init && vite",
+    "build": "node init && tsc && vite build",
     "preview": "vite preview",
     "server": "nodemon --files nodemon.json"
   },
