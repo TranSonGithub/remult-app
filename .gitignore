@@ -8,7 +8,6 @@ pnpm-debug.log*
 lerna-debug.log*
 
 node_modules/
-.env
 dist
 dist-ssr
 *.local
@@ -16,5 +15,5 @@ yarn.lock
 public
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
+config.bat
